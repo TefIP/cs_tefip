@@ -1,0 +1,18 @@
+bin/
+obj/
+artifacts/
+TestResults/
+*.user
+*.log
+.env
+.vs/
+.idea/
+.vscode/
+.DS_Store
+
+# Claude
+.claude/
+
+# Agent plans
+docs/superpowers/
+.superpowers/

@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <RootNamespace>TefIP</RootNamespace>
+    <AssemblyName>TefIP</AssemblyName>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>TefIP.Sdk</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>DJSYSTEM</Authors>
+    <Company>DJSYSTEM</Company>
+    <Product>TEF IP</Product>
+    <Description>C# SDK for TEF IP payment terminals: charges, reversals, order queue, sale screen, questions, display, printing and logs over the terminal's HTTP API.</Description>
+    <Copyright>Copyright (c) 2026 DJSYSTEM</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://www.tefip.com.br</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/TefIP/cs_tefip</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>tefip;tef;pix;payment;pos;pdv;smartpos;djsystem</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Text.Json" Version="8.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="TefIP.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
+
+</Project>
